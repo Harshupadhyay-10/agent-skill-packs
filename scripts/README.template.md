@@ -14,6 +14,8 @@ Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot and 
 ![licenses](https://img.shields.io/badge/licenses-MIT_%7C_Apache--2.0-f59e0b?style=flat-square)
 ![sync](https://img.shields.io/github/actions/workflow/status/{{REPO}}/sync.yml?label=weekly%20sync&style=flat-square)
 
+<img src="docs/demo.gif" alt="Installing the design and animation packs with one command, then into every agent with --agent all" width="860">
+
 [Quick start](#-quick-start) · [Packs](#-packs) · [All skills](#-all-skills) · [Agents](#-supported-agents) · [How it works](#-how-it-works) · [Add or remove a skill](#-contributing) · [Licensing](#%EF%B8%8F-licensing)
 
 </div>

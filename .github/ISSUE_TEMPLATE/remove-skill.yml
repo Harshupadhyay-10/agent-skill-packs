@@ -1,0 +1,27 @@
+name: ✖ Remove my skill
+description: Skill authors can ask for their skill to be removed, no questions asked
+title: "[remove] <skill name>"
+labels: ["remove-skill"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Sorry to see it go. Removal is done promptly, and no reason is needed.
+  - type: input
+    id: skills
+    attributes:
+      label: Skill name(s) to remove
+      placeholder: my-skill, my-other-skill (or "all from owner/repo")
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Your upstream repo
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (optional)

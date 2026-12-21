@@ -1,0 +1,47 @@
+name: ➕ Add my skill
+description: Suggest a skill (yours or someone else's) for a pack
+title: "[add] <skill name>"
+labels: ["add-skill"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Only skills under **MIT** or **Apache-2.0** can be included. The license file must be in the repo root or the skill folder, and the skill must not bundle assets under other licenses (stock photos, brand logos and so on).
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Path to the skill folder (the one with SKILL.md)
+      placeholder: skills/my-skill
+    validations:
+      required: true
+  - type: dropdown
+    id: license
+    attributes:
+      label: License
+      options: [MIT, Apache-2.0]
+    validations:
+      required: true
+  - type: dropdown
+    id: pack
+    attributes:
+      label: Which pack?
+      options: [design, animation, web, apple, mobile, cloud, ai-ml, documents, data, product, dev-workflow, lean, git-review, "new pack (explain below)"]
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it do, and why is it useful?
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Authorship
+      options:
+        - label: I am the author, or I have checked the author is fine with redistribution under the license above

@@ -14,7 +14,7 @@ Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot and 
 ![licenses](https://img.shields.io/badge/licenses-MIT_%7C_Apache--2.0-f59e0b?style=flat-square)
 ![sync](https://img.shields.io/github/actions/workflow/status/Harshupadhyay-10/agent-skill-packs/sync.yml?label=weekly%20sync&style=flat-square)
 
-[Quick start](#-quick-start) · [Packs](#-packs) · [All skills](#-all-skills) · [Agents](#-supported-agents) · [How it works](#-how-it-works) · [Licensing](#%EF%B8%8F-licensing)
+[Quick start](#-quick-start) · [Packs](#-packs) · [All skills](#-all-skills) · [Agents](#-supported-agents) · [How it works](#-how-it-works) · [Add or remove a skill](#-contributing) · [Licensing](#%EF%B8%8F-licensing)
 
 </div>
 
@@ -555,11 +555,26 @@ install.sh              ← installer for every agent
 ```bash
 python3 scripts/sync.py          # pull upstream and rebuild (needs git)
 python3 scripts/sync.py --check  # offline validation, runs in CI
+python3 scripts/sync.py --readme # re-render README after editing the template
 ```
 
 ## 🤝 Contributing
 
-Want a skill added? Open a PR that edits **only** [`sources.json`](sources.json):
+<div align="center">
+
+[![Add my skill](https://img.shields.io/badge/➕_Add_my_skill-22c55e?style=for-the-badge)](https://github.com/Harshupadhyay-10/agent-skill-packs/issues/new?template=add-skill.yml)
+&nbsp;
+[![Remove my skill](https://img.shields.io/badge/✖_Remove_my_skill-ef4444?style=for-the-badge)](https://github.com/Harshupadhyay-10/agent-skill-packs/issues/new?template=remove-skill.yml)
+
+</div>
+
+### Remove my skill
+
+**Are you the author of a skill in this repo and don't want it here?** Click **Remove my skill** above, or open an issue. It will be removed promptly, no questions asked. Your license allows redistribution, but your wishes come first.
+
+### Add my skill
+
+Wrote a skill, or know a great one? Click **Add my skill** above and fill in the repo and path. Or open a PR yourself that edits **only** [`sources.json`](sources.json):
 
 1. The upstream repo must have an **MIT** or **Apache-2.0** license file, at the root or in the skill folder.
 2. Add `{ "repo": "owner/name", "license": "MIT", "skills": { "<pack>": ["path/to/skill"] } }`.

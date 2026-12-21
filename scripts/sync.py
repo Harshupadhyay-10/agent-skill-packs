@@ -254,4 +254,9 @@ def check():
 
 
 if __name__ == "__main__":
-    check() if "--check" in sys.argv else sync()
+    if "--check" in sys.argv:
+        check()
+    elif "--readme" in sys.argv:  # re-render README from catalog.json after a template edit, no network
+        write_readme(json.loads((ROOT / "catalog.json").read_text()))
+    else:
+        sync()

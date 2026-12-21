@@ -101,6 +101,7 @@ for target in "${targets[@]}"; do
       added=$((added + 1))
     done
   done
-  echo "✓ $target: $added installed, $skipped already present (use --force to replace)"
+  case "$target" in "$HOME"/*) shown="~${target#"$HOME"}" ;; *) shown="$target" ;; esac
+  echo "✓ $shown: $added installed, $skipped already present (use --force to replace)"
 done
 echo "Restart your agent to load the new skills."

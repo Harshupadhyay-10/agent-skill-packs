@@ -1,0 +1,1404 @@
+{
+  "design": [
+    {
+      "name": "accessibility-review",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/accessibility-review",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Run a WCAG 2.1 AA accessibility audit on a design or page."
+    },
+    {
+      "name": "algorithmic-art",
+      "repo": "anthropics/skills",
+      "path": "skills/algorithmic-art",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration."
+    },
+    {
+      "name": "apple-design",
+      "repo": "emilkowalski/skills",
+      "path": "skills/apple-design",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web."
+    },
+    {
+      "name": "ask-emil",
+      "repo": "emilkowalski/skills",
+      "path": "skills/ask-emil",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Ask which skill or flow fits your situation."
+    },
+    {
+      "name": "ask-sonner",
+      "repo": "emilkowalski/skills",
+      "path": "skills/ask-sonner",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Guide to Sonner, the React toast library \u2014 install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating,\u2026"
+    },
+    {
+      "name": "brand-guidelines",
+      "repo": "anthropics/skills",
+      "path": "skills/brand-guidelines",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel."
+    },
+    {
+      "name": "break-ui",
+      "repo": "emilkowalski/skills",
+      "path": "skills/break-ui",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Try to break a piece of UI by feeding it worst-case data \u2014 long names, unbreakable emails, one-letter names, missing fields, huge counts, zero\u2026"
+    },
+    {
+      "name": "canvas-design",
+      "repo": "anthropics/skills",
+      "path": "skills/canvas-design",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy."
+    },
+    {
+      "name": "design-critique",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/design-critique",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Get structured design feedback on usability, hierarchy, and consistency."
+    },
+    {
+      "name": "design-handoff",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/design-handoff",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Generate developer handoff specs from a design."
+    },
+    {
+      "name": "design-system",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/design-system",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Audit, document, or extend your design system."
+    },
+    {
+      "name": "emil-design-eng",
+      "repo": "emilkowalski/skills",
+      "path": "skills/emil-design-eng",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software\u2026"
+    },
+    {
+      "name": "figma-designer",
+      "repo": "elayadesign/ai-design-skills",
+      "path": "skills/figma-designer",
+      "commit": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213",
+      "license": "MIT",
+      "description": "Design inside Figma the way this designer does: real variables, text styles, auto layout and components, on a fixed visual system (Tailwind type and\u2026"
+    },
+    {
+      "name": "frontend-design",
+      "repo": "anthropics/skills",
+      "path": "skills/frontend-design",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one."
+    },
+    {
+      "name": "impeccable",
+      "repo": "pbakaus/impeccable",
+      "path": ".claude/skills/impeccable",
+      "commit": "cd6468b3fa292d0c1625ebf275e0221d14858b77",
+      "license": "Apache-2.0",
+      "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android\u2026"
+    },
+    {
+      "name": "interrupt-ui",
+      "repo": "emilkowalski/skills",
+      "path": "skills/interrupt-ui",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Make every animation interruptible \u2014 interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the\u2026"
+    },
+    {
+      "name": "landing-page-design",
+      "repo": "elayadesign/ai-design-skills",
+      "path": "skills/landing-page-design",
+      "commit": "456d9e0d3e2d84c748bb143c6ca3d90c45e16213",
+      "license": "MIT",
+      "description": "Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus\u2026"
+    },
+    {
+      "name": "learn-taste",
+      "repo": "emilkowalski/skills",
+      "path": "skills/learn-taste",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
+    },
+    {
+      "name": "pick-ui-library",
+      "repo": "emilkowalski/skills",
+      "path": "skills/pick-ui-library",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Pick the library for a frontend task from a curated list \u2014 primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag\u2026"
+    },
+    {
+      "name": "prototype",
+      "repo": "emilkowalski/skills",
+      "path": "skills/prototype",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and\u2026"
+    },
+    {
+      "name": "research-synthesis",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/research-synthesis",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Synthesize user research into themes, insights, and recommendations."
+    },
+    {
+      "name": "taste-copywriting",
+      "repo": "Leonxlnx/taste-skill",
+      "path": "skills/taste-copywriting",
+      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "license": "MIT",
+      "description": "Write or edit website and interface copy in ordinary language."
+    },
+    {
+      "name": "theme-factory",
+      "repo": "anthropics/skills",
+      "path": "skills/theme-factory",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Toolkit for styling artifacts with a theme."
+    },
+    {
+      "name": "ui-research",
+      "repo": "emilkowalski/skills",
+      "path": "skills/ui-research",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Research a UI question before building \u2014 open the products, open-source components, and docs that solve it best, measure what they do (states,\u2026"
+    },
+    {
+      "name": "user-research",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/user-research",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Plan, conduct, and synthesize user research."
+    },
+    {
+      "name": "ux-copy",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "design/skills/ux-copy",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Write or review UX copy \u2014 microcopy, error messages, empty states, CTAs."
+    }
+  ],
+  "animation": [
+    {
+      "name": "animate",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animate",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose,\u2026"
+    },
+    {
+      "name": "animation-performance",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animation-performance",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the\u2026"
+    },
+    {
+      "name": "animation-vocabulary",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animation-vocabulary",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover\u2026"
+    },
+    {
+      "name": "choreograph",
+      "repo": "emilkowalski/skills",
+      "path": "skills/choreograph",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads\u2026"
+    },
+    {
+      "name": "find-animation-opportunities",
+      "repo": "emilkowalski/skills",
+      "path": "skills/find-animation-opportunities",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't."
+    },
+    {
+      "name": "gestures",
+      "repo": "emilkowalski/skills",
+      "path": "skills/gestures",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible."
+    },
+    {
+      "name": "gsap-core",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-core",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for the core API \u2014 gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive,\u2026"
+    },
+    {
+      "name": "gsap-frameworks",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-frameworks",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks \u2014 lifecycle, scoping selectors, cleanup on unmount."
+    },
+    {
+      "name": "gsap-performance",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-performance",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for performance \u2014 prefer transforms, avoid layout thrashing, will-change, batching."
+    },
+    {
+      "name": "gsap-plugins",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-plugins",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for GSAP plugins \u2014 registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText,\u2026"
+    },
+    {
+      "name": "gsap-react",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-react",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for React \u2014 useGSAP hook, refs, gsap.context(), cleanup."
+    },
+    {
+      "name": "gsap-scrolltrigger",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-scrolltrigger",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for ScrollTrigger \u2014 scroll-linked animations, pinning, scrub, triggers."
+    },
+    {
+      "name": "gsap-timeline",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-timeline",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for timelines \u2014 gsap.timeline(), position parameter, nesting, playback."
+    },
+    {
+      "name": "gsap-utils",
+      "repo": "greensock/gsap-skills",
+      "path": "skills/gsap-utils",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "license": "MIT",
+      "description": "Official GSAP skill for gsap.utils \u2014 clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe."
+    },
+    {
+      "name": "improve-animations",
+      "repo": "emilkowalski/skills",
+      "path": "skills/improve-animations",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans\u2026"
+    },
+    {
+      "name": "lenis",
+      "repo": "darkroomengineering/lenis",
+      "path": "skills/lenis",
+      "commit": "07c76857b96311052ed8649cb7d76e13f61238e8",
+      "license": "MIT",
+      "description": "Set up and debug Lenis smooth scroll (vanilla JS, React, Next.js, Vue, Nuxt) from the library's authors, Darkroom Engineering."
+    },
+    {
+      "name": "remove-animations",
+      "repo": "emilkowalski/skills",
+      "path": "skills/remove-animations",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Find the animations an interface doesn't need and remove them \u2014 motion on keyboard actions, high-frequency surfaces, functional data, and decoration\u2026"
+    },
+    {
+      "name": "review-animations",
+      "repo": "emilkowalski/skills",
+      "path": "skills/review-animations",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy."
+    }
+  ],
+  "web": [
+    {
+      "name": "chrome-extensions",
+      "repo": "GoogleChrome/modern-web-guidance",
+      "path": "skills/chrome-extensions",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "license": "Apache-2.0",
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices."
+    },
+    {
+      "name": "fix-layout-shift",
+      "repo": "emilkowalski/skills",
+      "path": "skills/fix-layout-shift",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Find and fix every layout shift in an app \u2014 content that jumps when fonts, images, or data arrive, buttons that move right before you click them,\u2026"
+    },
+    {
+      "name": "mobile-native",
+      "repo": "emilkowalski/skills",
+      "path": "skills/mobile-native",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Make a web app feel native on a phone \u2014 the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed."
+    },
+    {
+      "name": "modern-web-guidance",
+      "repo": "GoogleChrome/modern-web-guidance",
+      "path": "skills/modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "license": "Apache-2.0",
+      "description": "Search tool for modern web development best practices."
+    },
+    {
+      "name": "web-artifacts-builder",
+      "repo": "anthropics/skills",
+      "path": "skills/web-artifacts-builder",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,\u2026"
+    },
+    {
+      "name": "web-perf",
+      "repo": "cloudflare/skills",
+      "path": "skills/web-perf",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores."
+    },
+    {
+      "name": "webapp-testing",
+      "repo": "anthropics/skills",
+      "path": "skills/webapp-testing",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright."
+    }
+  ],
+  "apple": [
+    {
+      "name": "app-store-changelog",
+      "repo": "Dimillian/Skills",
+      "path": "app-store-changelog",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Create user-facing App Store release notes by collecting and summarizing all user-impacting changes since the last git tag (or a specified ref)."
+    },
+    {
+      "name": "ios-debugger-agent",
+      "repo": "Dimillian/Skills",
+      "path": "ios-debugger-agent",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Use XcodeBuildMCP to build, run, launch, and debug the current iOS project on a booted simulator."
+    },
+    {
+      "name": "macos-menubar-tuist-app",
+      "repo": "Dimillian/Skills",
+      "path": "macos-menubar-tuist-app",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Build, refactor, or review macOS menubar apps that use Tuist and SwiftUI."
+    },
+    {
+      "name": "macos-spm-app-packaging",
+      "repo": "Dimillian/Skills",
+      "path": "macos-spm-app-packaging",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Scaffold, build, and package SwiftPM-based macOS apps without an Xcode project."
+    },
+    {
+      "name": "swift-concurrency-expert",
+      "repo": "Dimillian/Skills",
+      "path": "swift-concurrency-expert",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Swift Concurrency review and remediation for Swift 6.2+."
+    },
+    {
+      "name": "swiftui-design-principles",
+      "repo": "arjitj2/swiftui-design-principles",
+      "path": ".",
+      "commit": "791d22d73f844167a3872530e3941185b730d8be",
+      "license": "MIT",
+      "description": "Design principles for building polished, native-feeling SwiftUI apps and widgets."
+    },
+    {
+      "name": "swiftui-liquid-glass",
+      "repo": "Dimillian/Skills",
+      "path": "swiftui-liquid-glass",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Implement, review, or improve SwiftUI features using the iOS 26+ Liquid Glass API."
+    },
+    {
+      "name": "swiftui-performance-audit",
+      "repo": "Dimillian/Skills",
+      "path": "swiftui-performance-audit",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Audit and improve SwiftUI runtime performance from code review and architecture."
+    },
+    {
+      "name": "swiftui-pro",
+      "repo": "twostraws/SwiftUI-Agent-Skill",
+      "path": "swiftui-pro",
+      "commit": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "license": "MIT",
+      "description": "Comprehensively reviews SwiftUI code for best practices on modern APIs, maintainability, and performance."
+    },
+    {
+      "name": "swiftui-ui-patterns",
+      "repo": "Dimillian/Skills",
+      "path": "swiftui-ui-patterns",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Best practices and example-driven guidance for building SwiftUI views and components, including navigation hierarchies, custom view modifiers, and\u2026"
+    },
+    {
+      "name": "swiftui-view-refactor",
+      "repo": "Dimillian/Skills",
+      "path": "swiftui-view-refactor",
+      "commit": "05ba982bfeb0d77d3c97d4542b0ee15034d05f84",
+      "license": "MIT",
+      "description": "Refactor and review SwiftUI view files with strong defaults for small dedicated subviews, MV-over-MVVM data flow, stable view trees, explicit\u2026"
+    },
+    {
+      "name": "write-swift",
+      "repo": "emilkowalski/skills",
+      "path": "skills/write-swift",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "How to write modern Swift well \u2014 modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent,\u2026"
+    }
+  ],
+  "mobile": [
+    {
+      "name": "animate-expo",
+      "repo": "emilkowalski/skills",
+      "path": "skills/animate-expo",
+      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "license": "MIT",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which\u2026"
+    },
+    {
+      "name": "create-react-native-library",
+      "repo": "callstackincubator/agent-skills",
+      "path": "skills/create-react-native-library",
+      "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "license": "MIT",
+      "description": "Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views."
+    },
+    {
+      "name": "eas-app-stores",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/eas-app-stores",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Build and submit iOS and Android apps with EAS to TestFlight, the App Store, or Google Play."
+    },
+    {
+      "name": "eas-update",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/eas-update",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI."
+    },
+    {
+      "name": "eas-workflows",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/eas-workflows",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Helps understand and write EAS workflow YAML files for Expo projects."
+    },
+    {
+      "name": "expo-animation",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-animation",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which\u2026"
+    },
+    {
+      "name": "expo-data-fetching",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-data-fetching",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Implement or debug data fetching in Expo apps."
+    },
+    {
+      "name": "expo-design-system",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-design-system",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Create or extend an Expo app's theme, design tokens, and reusable component conventions."
+    },
+    {
+      "name": "expo-dev-client",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-dev-client",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Build and distribute Expo development clients locally or via TestFlight for internal testing."
+    },
+    {
+      "name": "expo-native-ui",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-native-ui",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Build beautiful, native-feeling Expo screens."
+    },
+    {
+      "name": "expo-overview",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-overview",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Entry point for Expo and EAS tasks."
+    },
+    {
+      "name": "expo-router",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-router",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Navigation and routing for Expo Router."
+    },
+    {
+      "name": "expo-ui",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-ui",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android."
+    },
+    {
+      "name": "expo-upgrade",
+      "repo": "expo/skills",
+      "path": "plugins/expo/skills/expo-upgrade",
+      "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "license": "MIT",
+      "description": "Guidelines for upgrading Expo SDK versions and fixing dependency issues"
+    },
+    {
+      "name": "react-native-best-practices",
+      "repo": "callstackincubator/agent-skills",
+      "path": "skills/react-native-best-practices",
+      "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "license": "MIT",
+      "description": "Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations."
+    },
+    {
+      "name": "react-navigation",
+      "repo": "callstackincubator/agent-skills",
+      "path": "skills/react-navigation",
+      "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "license": "MIT",
+      "description": "Provides React Navigation UI patterns for stacks, tabs, drawers etc."
+    },
+    {
+      "name": "upgrading-react-native",
+      "repo": "callstackincubator/agent-skills",
+      "path": "skills/upgrading-react-native",
+      "commit": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+      "license": "MIT",
+      "description": "Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and\u2026"
+    }
+  ],
+  "cloud": [
+    {
+      "name": "agents-sdk",
+      "repo": "cloudflare/skills",
+      "path": "skills/agents-sdk",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
+    },
+    {
+      "name": "cloudflare",
+      "repo": "cloudflare/skills",
+      "path": "skills/cloudflare",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security."
+    },
+    {
+      "name": "durable-objects",
+      "repo": "cloudflare/skills",
+      "path": "skills/durable-objects",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination."
+    },
+    {
+      "name": "nextjs-on-cloudflare",
+      "repo": "cloudflare/skills",
+      "path": "skills/nextjs-on-cloudflare",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext."
+    },
+    {
+      "name": "stripe-apps",
+      "repo": "stripe/ai",
+      "path": "providers/claude/plugin/skills/stripe-apps",
+      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "license": "MIT",
+      "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides."
+    },
+    {
+      "name": "stripe-best-practices",
+      "repo": "stripe/ai",
+      "path": "providers/claude/plugin/skills/stripe-best-practices",
+      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "license": "MIT",
+      "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API\u2026"
+    },
+    {
+      "name": "stripe-docs",
+      "repo": "stripe/ai",
+      "path": "providers/claude/plugin/skills/stripe-docs",
+      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "license": "MIT",
+      "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference."
+    },
+    {
+      "name": "stripe-implementation-planner",
+      "repo": "stripe/ai",
+      "path": "providers/claude/plugin/skills/stripe-implementation-planner",
+      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "license": "MIT",
+      "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup."
+    },
+    {
+      "name": "supabase",
+      "repo": "supabase/agent-skills",
+      "path": "skills/supabase",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT",
+      "description": "Use when doing ANY task involving Supabase."
+    },
+    {
+      "name": "supabase-postgres-best-practices",
+      "repo": "supabase/agent-skills",
+      "path": "skills/supabase-postgres-best-practices",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT",
+      "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere."
+    },
+    {
+      "name": "workers-best-practices",
+      "repo": "cloudflare/skills",
+      "path": "skills/workers-best-practices",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Cloudflare Workers best practices for production applications."
+    },
+    {
+      "name": "wrangler",
+      "repo": "cloudflare/skills",
+      "path": "skills/wrangler",
+      "commit": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+      "license": "Apache-2.0",
+      "description": "Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including\u2026"
+    }
+  ],
+  "ai-ml": [
+    {
+      "name": "claude-api",
+      "repo": "anthropics/skills",
+      "path": "skills/claude-api",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration."
+    },
+    {
+      "name": "hf-cli",
+      "repo": "huggingface/skills",
+      "path": "skills/hf-cli",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Requires a terminal."
+    },
+    {
+      "name": "huggingface-datasets",
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-datasets",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download\u2026"
+    },
+    {
+      "name": "huggingface-gradio",
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-gradio",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Build Gradio web UIs and demos in Python."
+    },
+    {
+      "name": "huggingface-papers",
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-papers",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked\u2026"
+    },
+    {
+      "name": "huggingface-spaces",
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-spaces",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Build, deploy, and maintain applications on Hugging Face Spaces \u2014 Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading,\u2026"
+    },
+    {
+      "name": "huggingface-vision-trainer",
+      "repo": "huggingface/skills",
+      "path": "skills/huggingface-vision-trainer",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Trains and fine-tunes vision models for object detection (D-FINE, RT-DETR v2, DETR, YOLOS), image classification (timm models \u2014 MobileNetV3,\u2026"
+    },
+    {
+      "name": "mcp-builder",
+      "repo": "anthropics/skills",
+      "path": "skills/mcp-builder",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools."
+    },
+    {
+      "name": "skill-creator",
+      "repo": "anthropics/skills",
+      "path": "skills/skill-creator",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance."
+    },
+    {
+      "name": "train-sentence-transformers",
+      "repo": "huggingface/skills",
+      "path": "skills/train-sentence-transformers",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Train or fine-tune sentence-transformers models across `SentenceTransformer` (bi-encoder, dense or static embedding model for retrieval, similarity,\u2026"
+    },
+    {
+      "name": "transformers-js",
+      "repo": "huggingface/skills",
+      "path": "skills/transformers-js",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Use Transformers.js to run state-of-the-art machine learning models directly in JavaScript/TypeScript."
+    },
+    {
+      "name": "trl-training",
+      "repo": "huggingface/skills",
+      "path": "skills/trl-training",
+      "commit": "a36995947892afcd42e27f168c9d9962f54ff273",
+      "license": "Apache-2.0",
+      "description": "Post-train LLMs with TRL (Transformers Reinforcement Learning) \u2014 SFT, DPO, GRPO, KTO, and reward-model training."
+    }
+  ],
+  "documents": [
+    {
+      "name": "docx",
+      "repo": "anthropics/skills",
+      "path": "skills/docx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files)."
+    },
+    {
+      "name": "internal-comms",
+      "repo": "anthropics/skills",
+      "path": "skills/internal-comms",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use."
+    },
+    {
+      "name": "pdf",
+      "repo": "anthropics/skills",
+      "path": "skills/pdf",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Use this skill whenever the user wants to do anything with PDF files."
+    },
+    {
+      "name": "pptx",
+      "repo": "anthropics/skills",
+      "path": "skills/pptx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input, output, or both."
+    },
+    {
+      "name": "xlsx",
+      "repo": "anthropics/skills",
+      "path": "skills/xlsx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output."
+    }
+  ],
+  "data": [
+    {
+      "name": "analyze",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/analyze",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Answer data questions -- from quick lookups to full analyses."
+    },
+    {
+      "name": "build-dashboard",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/build-dashboard",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Build an interactive HTML dashboard with charts, filters, and tables."
+    },
+    {
+      "name": "create-viz",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/create-viz",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Create publication-quality visualizations with Python."
+    },
+    {
+      "name": "data-context-extractor",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/data-context-extractor",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Generate or improve a company-specific data analysis skill by extracting tribal knowledge from analysts."
+    },
+    {
+      "name": "data-visualization",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/data-visualization",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Create effective data visualizations with Python (matplotlib, seaborn, plotly)."
+    },
+    {
+      "name": "explore-data",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/explore-data",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Profile and explore a dataset to understand its shape, quality, and patterns."
+    },
+    {
+      "name": "sql-queries",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/sql-queries",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Write correct, performant SQL across all major data warehouse dialects (Snowflake, BigQuery, Databricks, PostgreSQL, etc.)."
+    },
+    {
+      "name": "statistical-analysis",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/statistical-analysis",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Apply statistical methods including descriptive stats, trend analysis, outlier detection, and hypothesis testing."
+    },
+    {
+      "name": "validate-data",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/validate-data",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "QA an analysis before sharing -- methodology, accuracy, and bias checks."
+    },
+    {
+      "name": "write-query",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "data/skills/write-query",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Write optimized SQL for your dialect with best practices."
+    }
+  ],
+  "product": [
+    {
+      "name": "competitive-brief",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/competitive-brief",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Create a competitive analysis brief for one or more competitors or a feature area."
+    },
+    {
+      "name": "metrics-review",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/metrics-review",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Review and analyze product metrics with trend analysis and actionable insights."
+    },
+    {
+      "name": "product-brainstorming",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/product-brainstorming",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Brainstorm product ideas, explore problem spaces, and challenge assumptions as a thinking partner."
+    },
+    {
+      "name": "roadmap-update",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/roadmap-update",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Update, create, or reprioritize your product roadmap."
+    },
+    {
+      "name": "sprint-planning",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/sprint-planning",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Plan a sprint \u2014 scope work, estimate capacity, set goals, and draft a sprint plan."
+    },
+    {
+      "name": "stakeholder-update",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/stakeholder-update",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Generate a stakeholder update tailored to audience and cadence."
+    },
+    {
+      "name": "synthesize-research",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/synthesize-research",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Synthesize user research from interviews, surveys, and feedback into structured insights."
+    },
+    {
+      "name": "write-spec",
+      "repo": "anthropics/knowledge-work-plugins",
+      "path": "product-management/skills/write-spec",
+      "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
+      "license": "Apache-2.0",
+      "description": "Write a feature spec or PRD from a problem statement or feature idea."
+    }
+  ],
+  "dev-workflow": [
+    {
+      "name": "brainstorming",
+      "repo": "obra/superpowers",
+      "path": "skills/brainstorming",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything\u2026"
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "repo": "obra/superpowers",
+      "path": "skills/dispatching-parallel-agents",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+    },
+    {
+      "name": "domain-modeling",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/domain-modeling",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "license": "MIT",
+      "description": "Build and sharpen a project's domain model."
+    },
+    {
+      "name": "executing-plans",
+      "repo": "obra/superpowers",
+      "path": "skills/executing-plans",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself \u2014 your human partner chose inline execution, or no\u2026"
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "repo": "obra/superpowers",
+      "path": "skills/finishing-a-development-branch",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work"
+    },
+    {
+      "name": "grill-me",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/grill-me",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "license": "MIT",
+      "description": "A relentless interview to sharpen a plan or design."
+    },
+    {
+      "name": "handoff",
+      "repo": "mattpocock/skills",
+      "path": "skills/productivity/handoff",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "license": "MIT",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up."
+    },
+    {
+      "name": "improve-codebase-architecture",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/improve-codebase-architecture",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "license": "MIT",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
+    },
+    {
+      "name": "receiving-code-review",
+      "repo": "obra/superpowers",
+      "path": "skills/receiving-code-review",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable -\u2026"
+    },
+    {
+      "name": "requesting-code-review",
+      "repo": "obra/superpowers",
+      "path": "skills/requesting-code-review",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+    },
+    {
+      "name": "subagent-driven-development",
+      "repo": "obra/superpowers",
+      "path": "skills/subagent-driven-development",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when executing implementation plans with independent tasks in the current session"
+    },
+    {
+      "name": "systematic-debugging",
+      "repo": "obra/superpowers",
+      "path": "skills/systematic-debugging",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+    },
+    {
+      "name": "test-driven-development",
+      "repo": "obra/superpowers",
+      "path": "skills/test-driven-development",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code"
+    },
+    {
+      "name": "to-spec",
+      "repo": "mattpocock/skills",
+      "path": "skills/engineering/to-spec",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "license": "MIT",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
+    },
+    {
+      "name": "using-git-worktrees",
+      "repo": "obra/superpowers",
+      "path": "skills/using-git-worktrees",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace\u2026"
+    },
+    {
+      "name": "using-superpowers",
+      "repo": "obra/superpowers",
+      "path": "skills/using-superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying\u2026"
+    },
+    {
+      "name": "verification-before-completion",
+      "repo": "obra/superpowers",
+      "path": "skills/verification-before-completion",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and\u2026"
+    },
+    {
+      "name": "writing-plans",
+      "repo": "obra/superpowers",
+      "path": "skills/writing-plans",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code"
+    },
+    {
+      "name": "writing-skills",
+      "repo": "obra/superpowers",
+      "path": "skills/writing-skills",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "license": "MIT",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+    }
+  ],
+  "lean": [
+    {
+      "name": "caveman",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/caveman",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept."
+    },
+    {
+      "name": "caveman-commit",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/caveman-commit",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Write a Conventional Commits message compressed to intent only."
+    },
+    {
+      "name": "caveman-compress",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/caveman-compress",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup."
+    },
+    {
+      "name": "caveman-help",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/caveman-help",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Quick-reference card for the three caveman skills and their commands."
+    },
+    {
+      "name": "caveman-review",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/caveman-review",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Compressed code review - one line per finding with location, problem and fix."
+    },
+    {
+      "name": "investigate-first",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/investigate-first",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Diagnose ambiguous failures before editing."
+    },
+    {
+      "name": "lean-build",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/lean-build",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Build feature work with high overbuilding risk."
+    },
+    {
+      "name": "migration",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/migration",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Implement reversible compatibility-safe transitions."
+    },
+    {
+      "name": "ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "path": "skills/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read."
+    },
+    {
+      "name": "ponytail-audit",
+      "repo": "DietrichGebert/ponytail",
+      "path": "skills/ponytail-audit",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or\u2026"
+    },
+    {
+      "name": "ponytail-debt",
+      "repo": "DietrichGebert/ponytail",
+      "path": "skills/ponytail-debt",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger."
+    },
+    {
+      "name": "ponytail-help",
+      "repo": "DietrichGebert/ponytail",
+      "path": "skills/ponytail-help",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "description": "Quick reference for ponytail levels, skills and commands."
+    },
+    {
+      "name": "ponytail-review",
+      "repo": "DietrichGebert/ponytail",
+      "path": "skills/ponytail-review",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line\u2026"
+    },
+    {
+      "name": "ponytail-task-to-pr",
+      "repo": "DietrichGebert/ponytail",
+      "path": "skills/ponytail-task-to-pr",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "license": "MIT",
+      "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each\u2026"
+    },
+    {
+      "name": "safe-refactor",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/safe-refactor",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Restructure code while preserving behavior."
+    },
+    {
+      "name": "surgical-patch",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/surgical-patch",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Fix bugs and small behavior changes at the narrowest responsible layer."
+    },
+    {
+      "name": "verify-and-stop",
+      "repo": "JuliusBrussee/caveman",
+      "path": "skills/verify-and-stop",
+      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "license": "Apache-2.0",
+      "description": "Prove existing work meets acceptance conditions without expanding scope."
+    }
+  ],
+  "git-review": [
+    {
+      "name": "agents-md",
+      "repo": "getsentry/skills",
+      "path": "skills/agents-md",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files."
+    },
+    {
+      "name": "code-simplifier",
+      "repo": "getsentry/skills",
+      "path": "skills/code-simplifier",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality."
+    },
+    {
+      "name": "commit",
+      "repo": "getsentry/skills",
+      "path": "skills/commit",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Use for every request to commit changes or draft a commit message."
+    },
+    {
+      "name": "create-branch",
+      "repo": "getsentry/skills",
+      "path": "skills/create-branch",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Create a git branch following Sentry naming conventions."
+    },
+    {
+      "name": "find-bugs",
+      "repo": "getsentry/skills",
+      "path": "skills/find-bugs",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes."
+    },
+    {
+      "name": "gha-security-review",
+      "repo": "getsentry/skills",
+      "path": "skills/gha-security-review",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "GitHub Actions security review for workflow exploitation vulnerabilities."
+    },
+    {
+      "name": "iterate-pr",
+      "repo": "getsentry/skills",
+      "path": "skills/iterate-pr",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Iterate on a PR until actionable CI passes and high/medium review feedback is addressed."
+    },
+    {
+      "name": "pr-writer",
+      "repo": "getsentry/skills",
+      "path": "skills/pr-writer",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Create or refresh reviewer-facing PR titles and descriptions."
+    },
+    {
+      "name": "skill-scanner",
+      "repo": "getsentry/skills",
+      "path": "skills/skill-scanner",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "license": "Apache-2.0",
+      "description": "Scan agent skills for security issues."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "web",
+  "version": "2026.12.21",
+  "description": "Modern HTML/CSS/JS, browser extensions, layout shift, web perf and testing. 7 skills.",
+  "author": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "homepage": "https://github.com/Harshupadhyay-10/agent-skill-packs#web",
+  "repository": "https://github.com/Harshupadhyay-10/agent-skill-packs",
+  "license": "Apache-2.0 AND MIT",
+  "keywords": [
+    "skills",
+    "web"
+  ]
+}

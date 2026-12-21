@@ -1,0 +1,296 @@
+{
+  "repo": "Harshupadhyay-10/agent-skill-packs",
+  "categories": {
+    "design": {
+      "title": "Design",
+      "tagline": "UI taste, design systems, critique, accessibility, Figma and landing pages."
+    },
+    "animation": {
+      "title": "Animation & Motion",
+      "tagline": "Motion that feels right: GSAP, Lenis, gestures, choreography and performance."
+    },
+    "web": {
+      "title": "Web Platform",
+      "tagline": "Modern HTML/CSS/JS, browser extensions, layout shift, web perf and testing."
+    },
+    "apple": {
+      "title": "Swift & Apple Platforms",
+      "tagline": "Modern Swift, SwiftUI, Liquid Glass, concurrency and macOS/iOS tooling."
+    },
+    "mobile": {
+      "title": "Mobile (Expo & React Native)",
+      "tagline": "Expo Router, EAS, native UI and React Native best practices."
+    },
+    "cloud": {
+      "title": "Cloud & Backend",
+      "tagline": "Cloudflare Workers, Supabase/Postgres and Stripe payments."
+    },
+    "ai-ml": {
+      "title": "AI & ML",
+      "tagline": "Hugging Face, model training, the Claude API, MCP servers and writing skills."
+    },
+    "documents": {
+      "title": "Documents & Office",
+      "tagline": "Create and edit Word, PDF, PowerPoint and Excel files."
+    },
+    "data": {
+      "title": "Data & Analytics",
+      "tagline": "SQL, exploration, statistics, dashboards and data visualisation."
+    },
+    "product": {
+      "title": "Product Management",
+      "tagline": "Specs, roadmaps, sprint planning, metrics and stakeholder updates."
+    },
+    "dev-workflow": {
+      "title": "Dev Workflow",
+      "tagline": "Brainstorm, plan, TDD, debug, review and ship: disciplined agent workflows."
+    },
+    "lean": {
+      "title": "Lean Coding",
+      "tagline": "Write less code and spend fewer tokens: ponytail and caveman."
+    },
+    "git-review": {
+      "title": "Git, PRs & Security Review",
+      "tagline": "Commits, branches, PR writing, bug hunting and security review."
+    }
+  },
+  "sources": [
+    {
+      "repo": "pbakaus/impeccable",
+      "license": "Apache-2.0",
+      "skills": { "design": [".claude/skills/impeccable"] }
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "license": "MIT",
+      "skills": { "design": ["skills/taste-copywriting"] }
+    },
+    {
+      "repo": "elayadesign/ai-design-skills",
+      "license": "MIT",
+      "skills": { "design": ["skills/figma-designer", "skills/landing-page-design"] }
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "license": "MIT",
+      "skills": {
+        "design": [
+          "skills/emil-design-eng", "skills/ask-emil", "skills/apple-design", "skills/break-ui",
+          "skills/pick-ui-library", "skills/prototype", "skills/learn-taste", "skills/ui-research",
+          "skills/interrupt-ui", "skills/ask-sonner"
+        ],
+        "animation": [
+          "skills/animate", "skills/animation-performance", "skills/animation-vocabulary",
+          "skills/choreograph", "skills/find-animation-opportunities", "skills/gestures",
+          "skills/improve-animations", "skills/remove-animations", "skills/review-animations"
+        ],
+        "web": ["skills/fix-layout-shift", "skills/mobile-native"],
+        "mobile": ["skills/animate-expo"],
+        "apple": ["skills/write-swift"]
+      }
+    },
+    {
+      "repo": "anthropics/skills",
+      "license": "Apache-2.0",
+      "skills": {
+        "design": [
+          "skills/frontend-design", "skills/canvas-design", "skills/theme-factory",
+          "skills/brand-guidelines", "skills/algorithmic-art"
+        ],
+        "web": ["skills/webapp-testing", "skills/web-artifacts-builder"],
+        "ai-ml": ["skills/claude-api", "skills/mcp-builder", "skills/skill-creator"],
+        "documents": [
+          "skills/docx", "skills/pdf", "skills/pptx", "skills/xlsx",
+          "skills/internal-comms"
+        ]
+      }
+    },
+    {
+      "repo": "anthropics/knowledge-work-plugins",
+      "license": "Apache-2.0",
+      "skills": {
+        "design": [
+          "design/skills/accessibility-review", "design/skills/design-critique",
+          "design/skills/design-handoff", "design/skills/design-system", "design/skills/ux-copy",
+          "design/skills/user-research", "design/skills/research-synthesis"
+        ],
+        "data": [
+          "data/skills/analyze", "data/skills/build-dashboard", "data/skills/create-viz",
+          "data/skills/data-context-extractor", "data/skills/data-visualization",
+          "data/skills/explore-data", "data/skills/sql-queries", "data/skills/statistical-analysis",
+          "data/skills/validate-data", "data/skills/write-query"
+        ],
+        "product": [
+          "product-management/skills/competitive-brief", "product-management/skills/metrics-review",
+          "product-management/skills/product-brainstorming", "product-management/skills/roadmap-update",
+          "product-management/skills/sprint-planning", "product-management/skills/stakeholder-update",
+          "product-management/skills/synthesize-research", "product-management/skills/write-spec"
+        ]
+      }
+    },
+    {
+      "repo": "greensock/gsap-skills",
+      "license": "MIT",
+      "skills": {
+        "animation": [
+          "skills/gsap-core", "skills/gsap-timeline", "skills/gsap-scrolltrigger", "skills/gsap-plugins",
+          "skills/gsap-react", "skills/gsap-frameworks", "skills/gsap-performance", "skills/gsap-utils"
+        ]
+      }
+    },
+    {
+      "repo": "darkroomengineering/lenis",
+      "license": "MIT",
+      "skills": { "animation": ["skills/lenis"] }
+    },
+    {
+      "repo": "GoogleChrome/modern-web-guidance",
+      "license": "Apache-2.0",
+      "skills": { "web": ["skills/modern-web-guidance", "skills/chrome-extensions"] }
+    },
+    {
+      "repo": "twostraws/SwiftUI-Agent-Skill",
+      "license": "MIT",
+      "skills": { "apple": ["swiftui-pro"] }
+    },
+    {
+      "repo": "arjitj2/swiftui-design-principles",
+      "license": "MIT",
+      "skills": { "apple": ["."] }
+    },
+    {
+      "repo": "Dimillian/Skills",
+      "license": "MIT",
+      "skills": {
+        "apple": [
+          "swiftui-liquid-glass", "swiftui-ui-patterns", "swiftui-view-refactor",
+          "swiftui-performance-audit", "swift-concurrency-expert", "ios-debugger-agent",
+          "macos-spm-app-packaging", "macos-menubar-tuist-app", "app-store-changelog"
+        ]
+      }
+    },
+    {
+      "repo": "expo/skills",
+      "license": "MIT",
+      "skills": {
+        "mobile": [
+          "plugins/expo/skills/expo-overview", "plugins/expo/skills/expo-router",
+          "plugins/expo/skills/expo-native-ui", "plugins/expo/skills/expo-ui",
+          "plugins/expo/skills/expo-data-fetching", "plugins/expo/skills/expo-animation",
+          "plugins/expo/skills/expo-design-system", "plugins/expo/skills/expo-dev-client",
+          "plugins/expo/skills/expo-upgrade", "plugins/expo/skills/eas-update",
+          "plugins/expo/skills/eas-workflows", "plugins/expo/skills/eas-app-stores"
+        ]
+      }
+    },
+    {
+      "repo": "callstackincubator/agent-skills",
+      "license": "MIT",
+      "skills": {
+        "mobile": [
+          "skills/react-native-best-practices", "skills/react-navigation",
+          "skills/upgrading-react-native", "skills/create-react-native-library"
+        ]
+      }
+    },
+    {
+      "repo": "cloudflare/skills",
+      "license": "Apache-2.0",
+      "skills": {
+        "cloud": [
+          "skills/cloudflare", "skills/workers-best-practices", "skills/wrangler",
+          "skills/durable-objects", "skills/agents-sdk", "skills/nextjs-on-cloudflare"
+        ],
+        "web": ["skills/web-perf"]
+      }
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "license": "MIT",
+      "skills": { "cloud": ["skills/supabase", "skills/supabase-postgres-best-practices"] }
+    },
+    {
+      "repo": "stripe/ai",
+      "license": "MIT",
+      "skills": {
+        "cloud": [
+          "providers/claude/plugin/skills/stripe-best-practices",
+          "providers/claude/plugin/skills/stripe-docs",
+          "providers/claude/plugin/skills/stripe-implementation-planner",
+          "providers/claude/plugin/skills/stripe-apps"
+        ]
+      }
+    },
+    {
+      "repo": "huggingface/skills",
+      "license": "Apache-2.0",
+      "skills": {
+        "ai-ml": [
+          "skills/hf-cli", "skills/huggingface-datasets", "skills/huggingface-gradio",
+          "skills/huggingface-spaces", "skills/huggingface-papers", "skills/trl-training",
+          "skills/transformers-js", "skills/train-sentence-transformers",
+          "skills/huggingface-vision-trainer"
+        ]
+      }
+    },
+    {
+      "repo": "obra/superpowers",
+      "license": "MIT",
+      "skills": {
+        "dev-workflow": [
+          "skills/using-superpowers", "skills/brainstorming", "skills/writing-plans",
+          "skills/executing-plans", "skills/subagent-driven-development",
+          "skills/dispatching-parallel-agents", "skills/test-driven-development",
+          "skills/systematic-debugging", "skills/verification-before-completion",
+          "skills/requesting-code-review", "skills/receiving-code-review",
+          "skills/using-git-worktrees", "skills/finishing-a-development-branch",
+          "skills/writing-skills"
+        ]
+      }
+    },
+    {
+      "repo": "mattpocock/skills",
+      "license": "MIT",
+      "skills": {
+        "dev-workflow": [
+          "skills/productivity/grill-me", "skills/productivity/handoff",
+          "skills/engineering/to-spec", "skills/engineering/improve-codebase-architecture",
+          "skills/engineering/domain-modeling"
+        ]
+      }
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "license": "MIT",
+      "skills": {
+        "lean": [
+          "skills/ponytail", "skills/ponytail-review", "skills/ponytail-audit",
+          "skills/ponytail-debt", "skills/ponytail-help", "skills/ponytail-task-to-pr"
+        ]
+      }
+    },
+    {
+      "repo": "JuliusBrussee/caveman",
+      "license": "Apache-2.0",
+      "skills": {
+        "lean": [
+          "skills/caveman", "skills/caveman-commit", "skills/caveman-review",
+          "skills/caveman-compress", "skills/caveman-help", "skills/investigate-first",
+          "skills/lean-build", "skills/migration", "skills/safe-refactor",
+          "skills/surgical-patch", "skills/verify-and-stop"
+        ]
+      }
+    },
+    {
+      "repo": "getsentry/skills",
+      "license": "Apache-2.0",
+      "skills": {
+        "git-review": [
+          "skills/commit", "skills/create-branch", "skills/pr-writer", "skills/iterate-pr",
+          "skills/find-bugs", "skills/code-simplifier",
+          "skills/gha-security-review", "skills/skill-scanner", "skills/agents-md"
+        ]
+      }
+    }
+  ]
+}

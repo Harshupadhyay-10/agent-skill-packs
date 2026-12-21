@@ -1,0 +1,16 @@
+{
+  "name": "ai-ml",
+  "version": "2026.12.21",
+  "description": "Hugging Face, model training, the Claude API, MCP servers and writing skills. 12 skills.",
+  "author": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "homepage": "https://github.com/Harshupadhyay-10/agent-skill-packs#ai-ml",
+  "repository": "https://github.com/Harshupadhyay-10/agent-skill-packs",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skills",
+    "ai-ml"
+  ]
+}

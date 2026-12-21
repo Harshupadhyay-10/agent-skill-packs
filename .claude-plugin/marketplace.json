@@ -1,0 +1,103 @@
+{
+  "name": "agent-skill-packs",
+  "owner": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "metadata": {
+    "description": "Curated MIT/Apache agent skills, one install per category."
+  },
+  "plugins": [
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "UI taste, design systems, critique, accessibility, Figma and landing pages. 26 skills.",
+      "version": "2026.12.21",
+      "category": "design"
+    },
+    {
+      "name": "animation",
+      "source": "./plugins/animation",
+      "description": "Motion that feels right: GSAP, Lenis, gestures, choreography and performance. 18 skills.",
+      "version": "2026.12.21",
+      "category": "animation"
+    },
+    {
+      "name": "web",
+      "source": "./plugins/web",
+      "description": "Modern HTML/CSS/JS, browser extensions, layout shift, web perf and testing. 7 skills.",
+      "version": "2026.12.21",
+      "category": "web"
+    },
+    {
+      "name": "apple",
+      "source": "./plugins/apple",
+      "description": "Modern Swift, SwiftUI, Liquid Glass, concurrency and macOS/iOS tooling. 12 skills.",
+      "version": "2026.12.21",
+      "category": "apple"
+    },
+    {
+      "name": "mobile",
+      "source": "./plugins/mobile",
+      "description": "Expo Router, EAS, native UI and React Native best practices. 17 skills.",
+      "version": "2026.12.21",
+      "category": "mobile"
+    },
+    {
+      "name": "cloud",
+      "source": "./plugins/cloud",
+      "description": "Cloudflare Workers, Supabase/Postgres and Stripe payments. 12 skills.",
+      "version": "2026.12.21",
+      "category": "cloud"
+    },
+    {
+      "name": "ai-ml",
+      "source": "./plugins/ai-ml",
+      "description": "Hugging Face, model training, the Claude API, MCP servers and writing skills. 12 skills.",
+      "version": "2026.12.21",
+      "category": "ai-ml"
+    },
+    {
+      "name": "documents",
+      "source": "./plugins/documents",
+      "description": "Create and edit Word, PDF, PowerPoint and Excel files. 5 skills.",
+      "version": "2026.12.21",
+      "category": "documents"
+    },
+    {
+      "name": "data",
+      "source": "./plugins/data",
+      "description": "SQL, exploration, statistics, dashboards and data visualisation. 10 skills.",
+      "version": "2026.12.21",
+      "category": "data"
+    },
+    {
+      "name": "product",
+      "source": "./plugins/product",
+      "description": "Specs, roadmaps, sprint planning, metrics and stakeholder updates. 8 skills.",
+      "version": "2026.12.21",
+      "category": "product"
+    },
+    {
+      "name": "dev-workflow",
+      "source": "./plugins/dev-workflow",
+      "description": "Brainstorm, plan, TDD, debug, review and ship: disciplined agent workflows. 19 skills.",
+      "version": "2026.12.21",
+      "category": "dev-workflow"
+    },
+    {
+      "name": "lean",
+      "source": "./plugins/lean",
+      "description": "Write less code and spend fewer tokens: ponytail and caveman. 17 skills.",
+      "version": "2026.12.21",
+      "category": "lean"
+    },
+    {
+      "name": "git-review",
+      "source": "./plugins/git-review",
+      "description": "Commits, branches, PR writing, bug hunting and security review. 9 skills.",
+      "version": "2026.12.21",
+      "category": "git-review"
+    }
+  ]
+}

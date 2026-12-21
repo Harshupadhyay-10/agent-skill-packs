@@ -1,0 +1,19 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sync.py --check
+      - run: bash -n install.sh
+      - name: installer smoke test
+        run: |
+          SKILL_PACKS_SRC="$PWD" ./install.sh design lean --dir "$RUNNER_TEMP/skills"
+          test -f "$RUNNER_TEMP/skills/impeccable/SKILL.md"
+          SKILL_PACKS_SRC="$PWD" ./install.sh design --dir "$RUNNER_TEMP/skills" | grep -q "0 installed"

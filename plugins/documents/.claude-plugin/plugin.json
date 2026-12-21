@@ -1,0 +1,16 @@
+{
+  "name": "documents",
+  "version": "2026.12.21",
+  "description": "Create and edit Word, PDF, PowerPoint and Excel files. 5 skills.",
+  "author": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "homepage": "https://github.com/Harshupadhyay-10/agent-skill-packs#documents",
+  "repository": "https://github.com/Harshupadhyay-10/agent-skill-packs",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skills",
+    "documents"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "apple",
+  "version": "2026.12.21",
+  "description": "Modern Swift, SwiftUI, Liquid Glass, concurrency and macOS/iOS tooling. 12 skills.",
+  "author": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "homepage": "https://github.com/Harshupadhyay-10/agent-skill-packs#apple",
+  "repository": "https://github.com/Harshupadhyay-10/agent-skill-packs",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "apple"
+  ]
+}

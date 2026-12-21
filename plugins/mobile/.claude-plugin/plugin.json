@@ -1,0 +1,16 @@
+{
+  "name": "mobile",
+  "version": "2026.12.21",
+  "description": "Expo Router, EAS, native UI and React Native best practices. 17 skills.",
+  "author": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "homepage": "https://github.com/Harshupadhyay-10/agent-skill-packs#mobile",
+  "repository": "https://github.com/Harshupadhyay-10/agent-skill-packs",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "mobile"
+  ]
+}

@@ -1,0 +1,27 @@
+name: weekly sync
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/sync.py
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: chore/upstream-sync
+          title: "chore: sync skills from upstream"
+          commit-message: "chore: sync skills from upstream"
+          body: "Automated weekly pull of every upstream repo in `sources.json`. License text was re-verified by `scripts/sync.py`. Review the diff before merging."
+          labels: sync

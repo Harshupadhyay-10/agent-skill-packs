@@ -1,0 +1,16 @@
+{
+  "name": "data",
+  "version": "2026.12.21",
+  "description": "SQL, exploration, statistics, dashboards and data visualisation. 10 skills.",
+  "author": {
+    "name": "Harshupadhyay-10",
+    "url": "https://github.com/Harshupadhyay-10"
+  },
+  "homepage": "https://github.com/Harshupadhyay-10/agent-skill-packs#data",
+  "repository": "https://github.com/Harshupadhyay-10/agent-skill-packs",
+  "license": "Apache-2.0",
+  "keywords": [
+    "skills",
+    "data"
+  ]
+}

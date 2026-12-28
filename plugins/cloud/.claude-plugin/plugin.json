@@ -1,6 +1,6 @@
 {
   "name": "cloud",
-  "version": "2026.12.21",
+  "version": "2026.12.28",
   "description": "Cloudflare Workers, Supabase/Postgres and Stripe payments. 12 skills.",
   "author": {
     "name": "Harshupadhyay-10",

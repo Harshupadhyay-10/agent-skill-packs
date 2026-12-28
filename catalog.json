@@ -12,7 +12,7 @@
       "name": "algorithmic-art",
       "repo": "anthropics/skills",
       "path": "skills/algorithmic-art",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration."
     },
@@ -20,7 +20,7 @@
       "name": "apple-design",
       "repo": "emilkowalski/skills",
       "path": "skills/apple-design",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Apple's approach to interface design and fluid, physical motion, translated for the web."
     },
@@ -28,7 +28,7 @@
       "name": "ask-emil",
       "repo": "emilkowalski/skills",
       "path": "skills/ask-emil",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Ask which skill or flow fits your situation."
     },
@@ -36,7 +36,7 @@
       "name": "ask-sonner",
       "repo": "emilkowalski/skills",
       "path": "skills/ask-sonner",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Guide to Sonner, the React toast library \u2014 install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating,\u2026"
     },
@@ -44,7 +44,7 @@
       "name": "brand-guidelines",
       "repo": "anthropics/skills",
       "path": "skills/brand-guidelines",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel."
     },
@@ -52,7 +52,7 @@
       "name": "break-ui",
       "repo": "emilkowalski/skills",
       "path": "skills/break-ui",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Try to break a piece of UI by feeding it worst-case data \u2014 long names, unbreakable emails, one-letter names, missing fields, huge counts, zero\u2026"
     },
@@ -60,7 +60,7 @@
       "name": "canvas-design",
       "repo": "anthropics/skills",
       "path": "skills/canvas-design",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Create beautiful visual art in .png and .pdf documents using design philosophy."
     },
@@ -92,9 +92,9 @@
       "name": "emil-design-eng",
       "repo": "emilkowalski/skills",
       "path": "skills/emil-design-eng",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
-      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software\u2026"
+      "description": "Build and polish UI motion and the invisible details that make an interface feel great."
     },
     {
       "name": "figma-designer",
@@ -108,7 +108,7 @@
       "name": "frontend-design",
       "repo": "anthropics/skills",
       "path": "skills/frontend-design",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one."
     },
@@ -116,17 +116,9 @@
       "name": "impeccable",
       "repo": "pbakaus/impeccable",
       "path": ".claude/skills/impeccable",
-      "commit": "cd6468b3fa292d0c1625ebf275e0221d14858b77",
+      "commit": "4216d6b1d942f86182a098b63badabaff4019138",
       "license": "Apache-2.0",
       "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android\u2026"
-    },
-    {
-      "name": "interrupt-ui",
-      "repo": "emilkowalski/skills",
-      "path": "skills/interrupt-ui",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "license": "MIT",
-      "description": "Make every animation interruptible \u2014 interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the\u2026"
     },
     {
       "name": "landing-page-design",
@@ -140,7 +132,7 @@
       "name": "learn-taste",
       "repo": "emilkowalski/skills",
       "path": "skills/learn-taste",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
     },
@@ -148,7 +140,7 @@
       "name": "pick-ui-library",
       "repo": "emilkowalski/skills",
       "path": "skills/pick-ui-library",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Pick the library for a frontend task from a curated list \u2014 primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag\u2026"
     },
@@ -156,7 +148,7 @@
       "name": "prototype",
       "repo": "emilkowalski/skills",
       "path": "skills/prototype",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and\u2026"
     },
@@ -172,7 +164,7 @@
       "name": "taste-copywriting",
       "repo": "Leonxlnx/taste-skill",
       "path": "skills/taste-copywriting",
-      "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+      "commit": "033b4aa63209158a6a8dd90c8a20bc2e782efbca",
       "license": "MIT",
       "description": "Write or edit website and interface copy in ordinary language."
     },
@@ -180,7 +172,7 @@
       "name": "theme-factory",
       "repo": "anthropics/skills",
       "path": "skills/theme-factory",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Toolkit for styling artifacts with a theme."
     },
@@ -188,7 +180,7 @@
       "name": "ui-research",
       "repo": "emilkowalski/skills",
       "path": "skills/ui-research",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Research a UI question before building \u2014 open the products, open-source components, and docs that solve it best, measure what they do (states,\u2026"
     },
@@ -211,26 +203,10 @@
   ],
   "animation": [
     {
-      "name": "animate",
-      "repo": "emilkowalski/skills",
-      "path": "skills/animate",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "license": "MIT",
-      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right \u2014 should it animate at all, what purpose,\u2026"
-    },
-    {
-      "name": "animation-performance",
-      "repo": "emilkowalski/skills",
-      "path": "skills/animation-performance",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "license": "MIT",
-      "description": "Keep web animations inside the frame budget \u2014 animate composite-only properties, keep motion off the main thread when the page is busy, and find the\u2026"
-    },
-    {
       "name": "animation-vocabulary",
       "repo": "emilkowalski/skills",
       "path": "skills/animation-vocabulary",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover\u2026"
     },
@@ -238,23 +214,15 @@
       "name": "choreograph",
       "repo": "emilkowalski/skills",
       "path": "skills/choreograph",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Coordinate several elements that animate together \u2014 decide what moves, in what order, how much they overlap, and what stays still \u2014 so a group reads\u2026"
-    },
-    {
-      "name": "find-animation-opportunities",
-      "repo": "emilkowalski/skills",
-      "path": "skills/find-animation-opportunities",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "license": "MIT",
-      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't."
     },
     {
       "name": "gestures",
       "repo": "emilkowalski/skills",
       "path": "skills/gestures",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible."
     },
@@ -326,33 +294,17 @@
       "name": "improve-animations",
       "repo": "emilkowalski/skills",
       "path": "skills/improve-animations",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
-      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans\u2026"
+      "description": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app."
     },
     {
       "name": "lenis",
       "repo": "darkroomengineering/lenis",
       "path": "skills/lenis",
-      "commit": "07c76857b96311052ed8649cb7d76e13f61238e8",
+      "commit": "49f9539f2974271aff4fff0acc03012150b52a1c",
       "license": "MIT",
       "description": "Set up and debug Lenis smooth scroll (vanilla JS, React, Next.js, Vue, Nuxt) from the library's authors, Darkroom Engineering."
-    },
-    {
-      "name": "remove-animations",
-      "repo": "emilkowalski/skills",
-      "path": "skills/remove-animations",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "license": "MIT",
-      "description": "Find the animations an interface doesn't need and remove them \u2014 motion on keyboard actions, high-frequency surfaces, functional data, and decoration\u2026"
-    },
-    {
-      "name": "review-animations",
-      "repo": "emilkowalski/skills",
-      "path": "skills/review-animations",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-      "license": "MIT",
-      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy."
     }
   ],
   "web": [
@@ -368,15 +320,15 @@
       "name": "fix-layout-shift",
       "repo": "emilkowalski/skills",
       "path": "skills/fix-layout-shift",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
-      "description": "Find and fix every layout shift in an app \u2014 content that jumps when fonts, images, or data arrive, buttons that move right before you click them,\u2026"
+      "description": "Fix interfaces that move when they shouldn't, in one component or across a whole app \u2014 content that jumps when fonts, images, or data arrive,\u2026"
     },
     {
       "name": "mobile-native",
       "repo": "emilkowalski/skills",
       "path": "skills/mobile-native",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Make a web app feel native on a phone \u2014 the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed."
     },
@@ -392,7 +344,7 @@
       "name": "web-artifacts-builder",
       "repo": "anthropics/skills",
       "path": "skills/web-artifacts-builder",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,\u2026"
     },
@@ -408,7 +360,7 @@
       "name": "webapp-testing",
       "repo": "anthropics/skills",
       "path": "skills/webapp-testing",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Toolkit for interacting with and testing local web applications using Playwright."
     }
@@ -506,7 +458,7 @@
       "name": "write-swift",
       "repo": "emilkowalski/skills",
       "path": "skills/write-swift",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "How to write modern Swift well \u2014 modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent,\u2026"
     }
@@ -516,7 +468,7 @@
       "name": "animate-expo",
       "repo": "emilkowalski/skills",
       "path": "skills/animate-expo",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "license": "MIT",
       "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right \u2014 should it animate, which\u2026"
     },
@@ -686,7 +638,7 @@
       "name": "stripe-apps",
       "repo": "stripe/ai",
       "path": "providers/claude/plugin/skills/stripe-apps",
-      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "license": "MIT",
       "description": "Build, modify, or review Stripe Apps and extensions using the relevant documentation and reference guides."
     },
@@ -694,7 +646,7 @@
       "name": "stripe-best-practices",
       "repo": "stripe/ai",
       "path": "providers/claude/plugin/skills/stripe-best-practices",
-      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "license": "MIT",
       "description": "Guides Stripe integration decisions across development and test environment planning (separate sandboxes vs the shared test mode sandbox), API\u2026"
     },
@@ -702,7 +654,7 @@
       "name": "stripe-docs",
       "repo": "stripe/ai",
       "path": "providers/claude/plugin/skills/stripe-docs",
-      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "license": "MIT",
       "description": "Use when the user or agent needs to read, search, or look up Stripe documentation or API reference."
     },
@@ -710,7 +662,7 @@
       "name": "stripe-implementation-planner",
       "repo": "stripe/ai",
       "path": "providers/claude/plugin/skills/stripe-implementation-planner",
-      "commit": "8d96446740143586ef7f4d88e65873669764ab8b",
+      "commit": "335fe82ee80360ef58431ed621446dcc5ecad105",
       "license": "MIT",
       "description": "Plans Stripe product selection and integration architecture for an initial Stripe setup or a material expansion of an existing setup."
     },
@@ -752,7 +704,7 @@
       "name": "claude-api",
       "repo": "anthropics/skills",
       "path": "skills/claude-api",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Reference for the Claude API / Anthropic SDK \u2014 model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration."
     },
@@ -808,7 +760,7 @@
       "name": "mcp-builder",
       "repo": "anthropics/skills",
       "path": "skills/mcp-builder",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools."
     },
@@ -816,7 +768,7 @@
       "name": "skill-creator",
       "repo": "anthropics/skills",
       "path": "skills/skill-creator",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Create new skills, modify and improve existing skills, and measure skill performance."
     },
@@ -850,7 +802,7 @@
       "name": "docx",
       "repo": "anthropics/skills",
       "path": "skills/docx",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files)."
     },
@@ -858,7 +810,7 @@
       "name": "internal-comms",
       "repo": "anthropics/skills",
       "path": "skills/internal-comms",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use."
     },
@@ -866,7 +818,7 @@
       "name": "pdf",
       "repo": "anthropics/skills",
       "path": "skills/pdf",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Use this skill whenever the user wants to do anything with PDF files."
     },
@@ -874,7 +826,7 @@
       "name": "pptx",
       "repo": "anthropics/skills",
       "path": "skills/pptx",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Use this skill any time a .pptx or .potx file is involved in any way \u2014 as input, output, or both."
     },
@@ -882,7 +834,7 @@
       "name": "xlsx",
       "repo": "anthropics/skills",
       "path": "skills/xlsx",
-      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "license": "Apache-2.0",
       "description": "Use this skill any time a spreadsheet file is the primary input or output."
     }
@@ -1056,7 +1008,7 @@
       "name": "domain-modeling",
       "repo": "mattpocock/skills",
       "path": "skills/engineering/domain-modeling",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "license": "MIT",
       "description": "Build and sharpen a project's domain model."
     },
@@ -1080,7 +1032,7 @@
       "name": "grill-me",
       "repo": "mattpocock/skills",
       "path": "skills/productivity/grill-me",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "license": "MIT",
       "description": "A relentless interview to sharpen a plan or design."
     },
@@ -1088,7 +1040,7 @@
       "name": "handoff",
       "repo": "mattpocock/skills",
       "path": "skills/productivity/handoff",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "license": "MIT",
       "description": "Compact the current conversation into a handoff document for another agent to pick up."
     },
@@ -1096,7 +1048,7 @@
       "name": "improve-codebase-architecture",
       "repo": "mattpocock/skills",
       "path": "skills/engineering/improve-codebase-architecture",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "license": "MIT",
       "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
     },
@@ -1144,7 +1096,7 @@
       "name": "to-spec",
       "repo": "mattpocock/skills",
       "path": "skills/engineering/to-spec",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "license": "MIT",
       "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed."
     },
@@ -1194,7 +1146,7 @@
       "name": "caveman",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/caveman",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept."
     },
@@ -1202,7 +1154,7 @@
       "name": "caveman-commit",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/caveman-commit",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Write a Conventional Commits message compressed to intent only."
     },
@@ -1210,7 +1162,7 @@
       "name": "caveman-compress",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/caveman-compress",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup."
     },
@@ -1218,7 +1170,7 @@
       "name": "caveman-help",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/caveman-help",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Quick-reference card for the three caveman skills and their commands."
     },
@@ -1226,7 +1178,7 @@
       "name": "caveman-review",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/caveman-review",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Compressed code review - one line per finding with location, problem and fix."
     },
@@ -1234,7 +1186,7 @@
       "name": "investigate-first",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/investigate-first",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Diagnose ambiguous failures before editing."
     },
@@ -1242,7 +1194,7 @@
       "name": "lean-build",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/lean-build",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Build feature work with high overbuilding risk."
     },
@@ -1250,7 +1202,7 @@
       "name": "migration",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/migration",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Implement reversible compatibility-safe transitions."
     },
@@ -1306,7 +1258,7 @@
       "name": "safe-refactor",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/safe-refactor",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Restructure code while preserving behavior."
     },
@@ -1314,7 +1266,7 @@
       "name": "surgical-patch",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/surgical-patch",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Fix bugs and small behavior changes at the narrowest responsible layer."
     },
@@ -1322,7 +1274,7 @@
       "name": "verify-and-stop",
       "repo": "JuliusBrussee/caveman",
       "path": "skills/verify-and-stop",
-      "commit": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
       "license": "Apache-2.0",
       "description": "Prove existing work meets acceptance conditions without expanding scope."
     }
@@ -1332,7 +1284,7 @@
       "name": "agents-md",
       "repo": "getsentry/skills",
       "path": "skills/agents-md",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Creates and maintains concise AGENTS.md and CLAUDE.md project instruction files."
     },
@@ -1340,7 +1292,7 @@
       "name": "code-simplifier",
       "repo": "getsentry/skills",
       "path": "skills/code-simplifier",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality."
     },
@@ -1348,7 +1300,7 @@
       "name": "commit",
       "repo": "getsentry/skills",
       "path": "skills/commit",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Use for every request to commit changes or draft a commit message."
     },
@@ -1356,7 +1308,7 @@
       "name": "create-branch",
       "repo": "getsentry/skills",
       "path": "skills/create-branch",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Create a git branch following Sentry naming conventions."
     },
@@ -1364,7 +1316,7 @@
       "name": "find-bugs",
       "repo": "getsentry/skills",
       "path": "skills/find-bugs",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes."
     },
@@ -1372,7 +1324,7 @@
       "name": "gha-security-review",
       "repo": "getsentry/skills",
       "path": "skills/gha-security-review",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "GitHub Actions security review for workflow exploitation vulnerabilities."
     },
@@ -1380,7 +1332,7 @@
       "name": "iterate-pr",
       "repo": "getsentry/skills",
       "path": "skills/iterate-pr",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Iterate on a PR until actionable CI passes and high/medium review feedback is addressed."
     },
@@ -1388,7 +1340,7 @@
       "name": "pr-writer",
       "repo": "getsentry/skills",
       "path": "skills/pr-writer",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Create or refresh reviewer-facing PR titles and descriptions."
     },
@@ -1396,7 +1348,7 @@
       "name": "skill-scanner",
       "repo": "getsentry/skills",
       "path": "skills/skill-scanner",
-      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "commit": "6bc9c0e69772c3511c424a063e78f396566927dd",
       "license": "Apache-2.0",
       "description": "Scan agent skills for security issues."
     }

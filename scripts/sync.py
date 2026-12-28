@@ -10,10 +10,14 @@ the declared SPDX id, and every vendored skill keeps its license next to it.
 """
 import datetime
 import json
+import os
 import re
 import shutil
 import subprocess
 import sys
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -96,7 +100,7 @@ def license_ok(path, spdx):
 def sync():
     if PLUGINS.exists():
         shutil.rmtree(PLUGINS)
-    seen, catalog = {}, {c: [] for c in MANIFEST["categories"]}
+    seen, catalog, removed = {}, {c: [] for c in MANIFEST["categories"]}, []
     for src in MANIFEST["sources"]:
         repo, spdx = src["repo"], src["license"]
         if spdx not in LICENSE_MARKERS:
@@ -112,7 +116,10 @@ def sync():
             for rel in paths:
                 skill_src = (checkout / rel).resolve()
                 if not (skill_src / "SKILL.md").is_file():
-                    fail(f"{repo}: no SKILL.md at {rel}")
+                    # Gone upstream: skip it and record who removed it, for the PR reviewer.
+                    print(f"  ! {rel} no longer exists upstream, skipping")
+                    removed.append(removal_info(repo, rel, cat))
+                    continue
                 meta = frontmatter(skill_src / "SKILL.md")
                 name = meta.get("name") or skill_src.name
                 if name in seen:
@@ -146,7 +153,79 @@ def sync():
     for skills in catalog.values():
         skills.sort(key=lambda s: s["name"])
     write_generated(catalog)
+    write_report(removed)
     check()
+
+
+def gh_api(path):
+    """GET from the GitHub REST API; None on any error. Uses GITHUB_TOKEN/GH_TOKEN when set."""
+    req = urllib.request.Request(f"https://api.github.com/{path}",
+                                 headers={"Accept": "application/vnd.github+json"})
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token:
+        req.add_header("Authorization", f"Bearer {token}")
+    try:
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return json.load(r)
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return None
+
+
+TRUSTED_ROLES = {"OWNER", "MEMBER", "COLLABORATOR"}
+
+
+def removal_info(repo, rel, cat):
+    """Find the upstream commit that deleted `rel`, who wrote it and who merged it."""
+    info = {"repo": repo, "path": rel, "pack": cat, "trusted": False}
+    commits = gh_api(f"repos/{repo}/commits?path={urllib.parse.quote(rel)}&per_page=1")
+    if not commits:
+        info["note"] = "could not find the removal commit (API error or history rewritten)"
+        return info
+    c = commits[0]
+    owner = repo.split("/")[0].lower()
+    author = (c.get("author") or {}).get("login") or c["commit"]["author"]["name"]
+    info.update(sha=c["sha"], author=author, date=c["commit"]["author"]["date"][:10],
+                message=c["commit"]["message"].split("\n")[0],
+                signed=c["commit"].get("verification", {}).get("verified", False))
+    trusted = author.lower() == owner
+    pulls = gh_api(f"repos/{repo}/commits/{c['sha']}/pulls") or []
+    if pulls:
+        pr = gh_api(f"repos/{repo}/pulls/{pulls[0]['number']}") or pulls[0]
+        merger = (pr.get("merged_by") or {}).get("login")
+        info.update(pr=pr["number"], pr_author=pr["user"]["login"],
+                    pr_role=pr.get("author_association", "NONE"), merged_by=merger)
+        trusted = trusted or info["pr_role"] in TRUSTED_ROLES or (merger or "").lower() == owner
+    info["trusted"] = trusted
+    return info
+
+
+def write_report(removed):
+    """PR body for the sync workflow (.cache/sync-report.md)."""
+    lines = ["Automated weekly pull of every upstream repo in `sources.json`. "
+             "License text was re-verified by `scripts/sync.py`. Review the diff before merging.", ""]
+    if removed:
+        lines += ["## Skills removed upstream", "",
+                  "These paths no longer exist upstream, so this PR drops them from their pack. "
+                  "If you agree, also delete them from `sources.json`; otherwise they are reported again next week.", "",
+                  "| | Skill path | Pack | Removed in | By | Merged via |", "|---|---|---|---|---|---|"]
+        for r in removed:
+            mark = "✅" if r["trusted"] else "⚠️"
+            if "sha" not in r:
+                lines.append(f"| ⚠️ | `{r['repo']}/{r['path']}` | {r['pack']} | {r['note']} | | |")
+                continue
+            commit = (f"[`{r['sha'][:7]}`](https://github.com/{r['repo']}/commit/{r['sha']}) "
+                      f"{r['date']}: {r['message'].replace('|', '/')}")
+            who = f"@{r['author']}" + (" (repo owner)" if r["author"].lower() == r["repo"].split("/")[0].lower() else "")
+            who += "" if r["signed"] else ", unsigned"
+            via = (f"PR #{r['pr']} by @{r['pr_author']} ({r['pr_role'].lower()})"
+                   + (f", merged by @{r['merged_by']}" if r.get("merged_by") else "")) if r.get("pr") else "direct push"
+            lines.append(f"| {mark} | `{r['repo']}/{r['path']}` | {r['pack']} | {commit} | {who} | {via} |")
+        lines += ["", "✅ made or merged by the repo owner, a member or a collaborator. "
+                  "⚠️ could not confirm that: check the commit before merging."]
+    CACHE.mkdir(exist_ok=True)
+    (CACHE / "sync-report.md").write_text("\n".join(lines) + "\n")
+    if removed:
+        print(f"{len(removed)} skill(s) removed upstream, see .cache/sync-report.md")
 
 
 def write_generated(catalog):

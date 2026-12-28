@@ -76,13 +76,11 @@
       "skills": {
         "design": [
           "skills/emil-design-eng", "skills/ask-emil", "skills/apple-design", "skills/break-ui",
-          "skills/pick-ui-library", "skills/prototype", "skills/learn-taste", "skills/ui-research",
-          "skills/interrupt-ui", "skills/ask-sonner"
+          "skills/pick-ui-library", "skills/prototype", "skills/learn-taste", "skills/ui-research", "skills/ask-sonner"
         ],
-        "animation": [
-          "skills/animate", "skills/animation-performance", "skills/animation-vocabulary",
-          "skills/choreograph", "skills/find-animation-opportunities", "skills/gestures",
-          "skills/improve-animations", "skills/remove-animations", "skills/review-animations"
+        "animation": [ "skills/animation-vocabulary",
+          "skills/choreograph", "skills/gestures",
+          "skills/improve-animations"
         ],
         "web": ["skills/fix-layout-shift", "skills/mobile-native"],
         "mobile": ["skills/animate-expo"],

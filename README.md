@@ -4,11 +4,11 @@
 
 # 🧰 Agent Skill Packs
 
-**172 hand-picked, open-source agent skills in 13 packs. One command installs a whole pack.**
+**166 hand-picked, open-source agent skills in 13 packs. One command installs a whole pack.**
 
 Works with Claude Code, Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot and any agent that reads `SKILL.md`.
 
-![skills](https://img.shields.io/badge/skills-172-7c3aed?style=flat-square)
+![skills](https://img.shields.io/badge/skills-166-7c3aed?style=flat-square)
 ![packs](https://img.shields.io/badge/packs-13-0ea5e9?style=flat-square)
 ![sources](https://img.shields.io/badge/upstream_repos-23-10b981?style=flat-square)
 ![licenses](https://img.shields.io/badge/licenses-MIT_%7C_Apache--2.0-f59e0b?style=flat-square)
@@ -66,8 +66,8 @@ The installer never overwrites a skill you already have. Pass `--force` to repla
 
 | Pack | What's inside | Skills | Claude Code |
 |---|---|---:|---|
-| [**Design**](#design) | UI taste, design systems, critique, accessibility, Figma and landing pages. | 26 | `/plugin install design@agent-skill-packs` |
-| [**Animation & Motion**](#animation) | Motion that feels right: GSAP, Lenis, gestures, choreography and performance. | 18 | `/plugin install animation@agent-skill-packs` |
+| [**Design**](#design) | UI taste, design systems, critique, accessibility, Figma and landing pages. | 25 | `/plugin install design@agent-skill-packs` |
+| [**Animation & Motion**](#animation) | Motion that feels right: GSAP, Lenis, gestures, choreography and performance. | 13 | `/plugin install animation@agent-skill-packs` |
 | [**Web Platform**](#web) | Modern HTML/CSS/JS, browser extensions, layout shift, web perf and testing. | 7 | `/plugin install web@agent-skill-packs` |
 | [**Swift & Apple Platforms**](#apple) | Modern Swift, SwiftUI, Liquid Glass, concurrency and macOS/iOS tooling. | 12 | `/plugin install apple@agent-skill-packs` |
 | [**Mobile (Expo & React Native)**](#mobile) | Expo Router, EAS, native UI and React Native best practices. | 17 | `/plugin install mobile@agent-skill-packs` |
@@ -83,7 +83,7 @@ The installer never overwrites a skill you already have. Pass `--force` to repla
 ## 📚 All skills
 
 <a id="design"></a>
-### Design &nbsp;·&nbsp; `design` &nbsp;·&nbsp; 26 skills
+### Design &nbsp;·&nbsp; `design` &nbsp;·&nbsp; 25 skills
 
 UI taste, design systems, critique, accessibility, Figma and landing pages.
 
@@ -96,7 +96,7 @@ curl -fsSL https://raw.githubusercontent.com/Harshupadhyay-10/agent-skill-packs/
 ```
 
 <details>
-<summary><b>Show all 26 skills</b></summary>
+<summary><b>Show all 25 skills</b></summary>
 
 | Skill | What it does | Source | License |
 |---|---|---|---|
@@ -111,11 +111,10 @@ curl -fsSL https://raw.githubusercontent.com/Harshupadhyay-10/agent-skill-packs/
 | `design-critique` | Get structured design feedback on usability, hierarchy, and consistency. | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Apache-2.0 |
 | `design-handoff` | Generate developer handoff specs from a design. | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Apache-2.0 |
 | `design-system` | Audit, document, or extend your design system. | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | Apache-2.0 |
-| `emil-design-eng` | Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
+| `emil-design-eng` | Build and polish UI motion and the invisible details that make an interface feel great. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `figma-designer` | Design inside Figma the way this designer does: real variables, text styles, auto layout and components, on a fixed visual system (Tailwind type and… | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | MIT |
 | `frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 |
 | `impeccable` | Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android… | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Apache-2.0 |
-| `interrupt-ui` | Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `landing-page-design` | Complete system for building high converting landing pages: intake questions, page structure, layout selection, conversion copywriting, SEO, plus… | [elayadesign/ai-design-skills](https://github.com/elayadesign/ai-design-skills) | MIT |
 | `learn-taste` | Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `pick-ui-library` | Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
@@ -130,7 +129,7 @@ curl -fsSL https://raw.githubusercontent.com/Harshupadhyay-10/agent-skill-packs/
 </details>
 
 <a id="animation"></a>
-### Animation & Motion &nbsp;·&nbsp; `animation` &nbsp;·&nbsp; 18 skills
+### Animation & Motion &nbsp;·&nbsp; `animation` &nbsp;·&nbsp; 13 skills
 
 Motion that feels right: GSAP, Lenis, gestures, choreography and performance.
 
@@ -143,15 +142,12 @@ curl -fsSL https://raw.githubusercontent.com/Harshupadhyay-10/agent-skill-packs/
 ```
 
 <details>
-<summary><b>Show all 18 skills</b></summary>
+<summary><b>Show all 13 skills</b></summary>
 
 | Skill | What it does | Source | License |
 |---|---|---|---|
-| `animate` | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose,… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
-| `animation-performance` | Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `animation-vocabulary` | Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `choreograph` | Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
-| `find-animation-opportunities` | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `gestures` | Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `gsap-core` | Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive,… | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
 | `gsap-frameworks` | Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
@@ -161,10 +157,8 @@ curl -fsSL https://raw.githubusercontent.com/Harshupadhyay-10/agent-skill-packs/
 | `gsap-scrolltrigger` | Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
 | `gsap-timeline` | Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
 | `gsap-utils` | Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT |
-| `improve-animations` | Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
+| `improve-animations` | Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `lenis` | Set up and debug Lenis smooth scroll (vanilla JS, React, Next.js, Vue, Nuxt) from the library's authors, Darkroom Engineering. | [darkroomengineering/lenis](https://github.com/darkroomengineering/lenis) | MIT |
-| `remove-animations` | Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
-| `review-animations` | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 
 </details>
 
@@ -187,7 +181,7 @@ curl -fsSL https://raw.githubusercontent.com/Harshupadhyay-10/agent-skill-packs/
 | Skill | What it does | Source | License |
 |---|---|---|---|
 | `chrome-extensions` | Build and publish Chrome Extensions using Manifest V3 best practices. | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 |
-| `fix-layout-shift` | Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them,… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
+| `fix-layout-shift` | Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive,… | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `mobile-native` | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT |
 | `modern-web-guidance` | Search tool for modern web development best practices. | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) | Apache-2.0 |
 | `web-artifacts-builder` | Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS,… | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 |
